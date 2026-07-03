@@ -1,0 +1,116 @@
+import type { Restaurant, PointsTransaction } from '../types';
+
+export const mockRestaurants: Restaurant[] = [
+  {
+    id: 'r1',
+    name: 'Buka Express',
+    cuisineType: 'Nigerian',
+    rating: 4.7,
+    photoUrl: 'https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400',
+    tags: ['Jollof', 'Delivery', 'Open Now'],
+    isFavorited: true,
+  },
+  {
+    id: 'r2',
+    name: 'The Continental Kitchen',
+    cuisineType: 'Continental',
+    rating: 4.2,
+    photoUrl: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400',
+    tags: ['Pasta', 'Fine Dining', 'Reservations'],
+    isFavorited: false,
+  },
+  {
+    id: 'r3',
+    name: 'Mama Titi\'s Kitchen',
+    cuisineType: 'Nigerian',
+    rating: 4.9,
+    photoUrl: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400',
+    tags: ['Egusi', 'Pepper Soup', 'Open Now', 'Dine-In'],
+    isFavorited: true,
+  },
+  {
+    id: 'r4',
+    name: 'Café Medina',
+    cuisineType: 'Continental',
+    rating: 3.8,
+    photoUrl: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400',
+    tags: ['Brunch', 'Coffee', 'Delivery'],
+    isFavorited: false,
+  },
+  {
+    id: 'r5',
+    name: 'Iya Basira Spot',
+    cuisineType: 'Nigerian',
+    rating: 4.5,
+    photoUrl: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400',
+    tags: ['Amala', 'Ewedu', 'Budget Friendly', 'Open Now'],
+    isFavorited: true,
+  },
+  {
+    id: 'r6',
+    name: 'Le Bistro Lagos',
+    cuisineType: 'Continental',
+    rating: 4.0,
+    photoUrl: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400',
+    tags: ['French', 'Fine Dining', 'Wine Bar'],
+    isFavorited: false,
+  },
+  {
+    id: 'r7',
+    name: 'Suya Republic',
+    cuisineType: 'Nigerian',
+    rating: 4.6,
+    photoUrl: 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=400',
+    tags: ['Suya', 'Grills', 'Late Night', 'Delivery'],
+    isFavorited: false,
+  },
+  {
+    id: 'r8',
+    name: 'The Grill House',
+    cuisineType: 'Continental',
+    rating: 3.5,
+    photoUrl: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    tags: ['BBQ', 'Burgers', 'Family Friendly'],
+    isFavorited: true,
+  },
+];
+
+export const pointsBalance: number = 140;
+
+export const pointsHistory: PointsTransaction[] = [
+  {
+    id: 'pt3',
+    type: 'REVIEW',
+    points: 20,
+    restaurantName: 'The Continental Kitchen',
+    createdAt: '2026-06-28T14:30:00Z',
+  },
+  {
+    id: 'pt1',
+    type: 'CHECK_IN',
+    points: 50,
+    restaurantName: 'Buka Express',
+    createdAt: '2026-07-01T09:15:00Z',
+  },
+  {
+    id: 'pt5',
+    type: 'CHECK_IN',
+    points: 50,
+    restaurantName: 'Suya Republic',
+    createdAt: '2026-06-15T20:45:00Z',
+  },
+  {
+    id: 'pt2',
+    type: 'REVIEW',
+    points: 20,
+    restaurantName: 'Mama Titi\'s Kitchen',
+    createdAt: '2026-06-30T18:00:00Z',
+  },
+  {
+    id: 'pt4',
+    type: 'CHECK_IN',
+    points: 50,
+    restaurantName: 'Iya Basira Spot',
+    createdAt: '2026-06-20T12:00:00Z',
+  },
+];
